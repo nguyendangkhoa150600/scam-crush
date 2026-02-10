@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day Security Protocol</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Pacifico&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+    <div class="background-overlay"></div>
+
+    <main class="container">
+        <!-- Initial Identity Verification -->
+        <div id="verification-card" class="glass-card">
+            <div class="icon-header">🔒</div>
+            <h1>BẢO MẬT HỆ THỐNG</h1>
+            <p>Phát hiện có một tin nhắn bí mật dành cho bạn. <br>Vui lòng xác nhận danh tính để tiếp tục.</p>
+            <button id="verify-btn" class="primary-btn">Xác nhận bạn là Thanh Phương </button>
+        </div>
+
+        <!-- The "Scam" Question -->
+        <div id="question-card" class="glass-card hidden">
+            <div class="heart-icon">❤️</div>
+            <h1 class="love-text">Hello chị bé!</h1>
+            <p>14/2 này, Khoa có thể mời chị bé đi chơi 1 buổi được hông?</p>
+            <div class="button-group">
+                <button id="yes-btn" class="primary-btn">Đồng ý nheeee!</button>
+                <button id="no-btn" class="secondary-btn">Hông đồng ý</button>
+            </div>
+        </div>
+
+        <!-- Success Message -->
+        <div id="success-card" class="glass-card hidden">
+            <div class="success-icon">🎉</div>
+            <h1 class="love-text">Chốt đơn nhé!</h1>
+            <p>Khoa đã lưu lịch hẹn vào lúc 19:00 ngày 14/02 rồi á. <br> Không được bùng đâu á nha! 😉</p>
+            <div class="details">
+                <p>📍 Địa điểm: Sẽ là một bất ngờ!</p>
+                <p>👗 Dresscode: Đẹp nhất có thể</p>
+            </div>
+            <button id="gift-btn" class="primary-btn">Nhận quà nè</button>
+        </div>
+
+        <!-- Guilt Modals -->
+        <div id="modal-overlay" class="modal-overlay hidden">
+            <!-- Modal 1 -->
+            <div id="guilt-modal-1" class="guilt-modal hidden">
+                <p>Bộ chị không muốn đi với em hả? 🥺</p>
+                <div class="modal-buttons">
+                    <button id="guilt-1-yes" class="mini-btn primary">Có muốn đi</button>
+                    <button id="guilt-1-no" class="mini-btn secondary">Không muốn đi</button>
+                </div>
+            </div>
+
+            <!-- Modal 2 -->
+            <div id="guilt-modal-2" class="guilt-modal hidden">
+                <p>Ơ nói vậy mà vẫn chọn không cơ á, cho chị chọn lại đó!🥺</p>
+                <div class="modal-buttons">
+                    <button id="guilt-2-yes" class="mini-btn primary">Chốt đi</button>
+                    <button id="guilt-2-no" class="mini-btn secondary">Không đi</button>
+                </div>
+            </div>
+
+            <!-- Modal 3 -->
+            <div id="guilt-modal-3" class="guilt-modal hidden">
+                <p>Oke thôi, chị chắc chắn với quyết định của mình ròi phải hông?😡</p>
+                <div class="modal-buttons">
+                    <button id="guilt-3-yes" class="mini-btn primary">Chắc chắn</button>
+                    <button id="guilt-3-no" class="mini-btn secondary">Không chắc chắn</button>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
